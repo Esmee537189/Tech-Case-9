@@ -1,0 +1,6 @@
+{
+  "home": "Home pagina",
+  "batteryLevel": "Batterij percentage",
+  "timeTillFull": "Wordt opgeladen: over {count, plural, =0{nul minuten} =1{1 minuut} other{{count} minuten}} is de batterij vol",
+  "timeTillEmpty": "Over {count, plural, =0{nul minuten} =1{1 minuut} other{{count} minuten}} is de batterij leeg"
+}

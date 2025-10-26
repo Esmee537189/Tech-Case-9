@@ -1,0 +1,30 @@
+{
+  "home": "Home page",
+  "@home": {
+    "description": "The text that says home"
+  },
+  "batteryLevel": "Battery level",
+  "@batteryLevel": {
+    "description": "The text that says battery level"
+  },
+  "timeTillFull": "Charging: {count, plural, =0{zero minutes} =1{1 minute} other{{count} minutes}} till battery is full",
+  "@timeTillFull": {
+    "description": "A plural for the amount of minutes till battery is full",
+    "placeholders": {
+      "count": {
+        "type": "num",
+        "format": "compact"
+      }
+    }
+  },
+  "timeTillEmpty": "Time till battery is empty: {count, plural, =0{zero minutes} =1{1 minute} other{{count} minutes}}",
+  "@timeTillEmpty": {
+    "description": "A plural for the amount of minutes till battery is empty",
+    "placeholders": {
+      "count": {
+        "type": "num",
+        "format": "compact"
+      }
+    }
+  }
+}
